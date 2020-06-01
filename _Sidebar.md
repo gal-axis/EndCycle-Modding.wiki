@@ -1,4 +1,4 @@
-# Table of Contents
+# Sections
 
 * [[Home]]
 * [[Questions, Help And Support]]
