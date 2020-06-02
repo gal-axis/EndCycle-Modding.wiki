@@ -6,48 +6,49 @@ You learned how to bring your own images into the game in our "Inserting Sprites
 
 To start, go to "Patchwork Meta" and "Add Battle Meta"
 
-[previewimg=15371916;sizeOriginal,floatLeft;c1.png][/previewimg]
+![](https://steamuserimages-a.akamaihd.net/ugc/832512818127152488/62242CACA34192D18E91260D899A3885313B3E7B/)
 
 Name your patchwork, and assign the Drawable (image) you want to use for the idle status of your character.
 
-[previewimg=15371917;sizeOriginal,floatLeft;c2.png][/previewimg]
+![](https://steamuserimages-a.akamaihd.net/ugc/832512818127152502/A4CCC8A1D452AD217B9CB7C32D9745A3A98F0CED/)
 
 Bonus tip: You can search inside of dropdown menus by simply typing the name you want to search.
 
-[previewimg=15371918;sizeOriginal,floatLeft;c3.png][/previewimg]
+![](https://steamuserimages-a.akamaihd.net/ugc/832512818127152517/42620E90C1484A9009E447382F003F38F97427F5/)
 
 You can now assign an image to every status of your character. 
 During a battle your character will change automatically between those images depending on it's status.
 
-[previewimg=15371919;sizeOriginal,floatLeft;c4.png][/previewimg]
+![](https://steamuserimages-a.akamaihd.net/ugc/832512818127152539/75D049600D6E008A96F22349E1BCD31674CE088A/)
 
 Please don't forget to save your patchwork!
 
-[previewimg=15371920;sizeOriginal,floatLeft;c5.png][/previewimg]
+![](https://steamuserimages-a.akamaihd.net/ugc/832512818127152549/7D7D6441A4D9AA1A5D9D3233433F3C0977022D3A/)
 
 Go to the Battle Entity tab and press Add Entity
 
-[previewimg=15371921;sizeOriginal,floatLeft;c6.png][/previewimg]
+![](https://steamuserimages-a.akamaihd.net/ugc/832512818127152561/B7DA4F85660246E505D2E2165F0F43931EB9F935/)
 
 Give your new character a name and description
 
-[previewimg=15371922;sizeOriginal,floatLeft;c7.png][/previewimg]
+![](https://steamuserimages-a.akamaihd.net/ugc/832512818127152603/E86A7B2B04E33A43AED21E66F04D7A61E056149C/)
 
 Select the patchwork we just created for the character
 
-[previewimg=15371923;sizeOriginal,floatLeft;c8.png][/previewimg]
+![](https://steamuserimages-a.akamaihd.net/ugc/832512818127152642/992F83E238B42126B2D786823C50590F6520536E/)
 
 Adjust the character's attributes as to your liking
 
-[previewimg=15371924;sizeOriginal,floatLeft;c9.png][/previewimg]
+![](https://steamuserimages-a.akamaihd.net/ugc/832512818127152652/E89351A95D091B2BC893C5080E3AD571B9C4E660/)
 
  If you want the character to be selectable by the player, make sure to check the Visible checkbox!
 
-[previewimg=15371925;sizeOriginal,floatLeft;c10.png][/previewimg]
+![](https://steamuserimages-a.akamaihd.net/ugc/832512818127152664/D293C6C1FFA5B8CC4B21D2FBA5BC47D74BD6D169/)
 
 Save your character.
-[previewimg=15371926;sizeOriginal,floatLeft;c11.png][/previewimg]
+
+![](https://steamuserimages-a.akamaihd.net/ugc/832512818127152675/9CC37309DFB7BA68E82064F6967D2BF33FCE91D6/)
 
 Voila! Your character can now be selected at the character select screen!
 
-[previewimg=15371927;sizeOriginal,floatLeft;c12.png][/previewimg]
+![](https://steamuserimages-a.akamaihd.net/ugc/832512818127152685/770BAB2BEEE910F349458B5D986B84C6CFE06CE7/)
