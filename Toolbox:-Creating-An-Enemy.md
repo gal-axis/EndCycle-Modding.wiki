@@ -33,7 +33,7 @@ This one will make the enemy jump up the Y-Axis.
 Now we add another "Move Data".
 This one will make the enemy use the VOC we created in our attack-tutorial and wait 3 seconds before starting the next move.
 
-![](https://steamuserimages-a.akamaihd.net/ugc/832512818127729006/ECE57254500CCCB81AAA505380B008FE814475C2/)
+![](https://raw.githubusercontent.com/gal-axis/EndCycle-Modding/master/Wiki%20Images/Toolbox%20-%20Creating%20An%20Enemy/07-AddAnotherMoveData.png)
 
 We add another move. 
 This one makes the enemy go downwards again.
