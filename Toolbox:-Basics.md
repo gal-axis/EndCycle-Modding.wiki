@@ -11,29 +11,29 @@ To start, think of a good name for your mod, enter it into the highlighted box, 
 ![](https://steamuserimages-a.akamaihd.net/ugc/832512818118565922/13F8D84FECD613BBE872E497F460BCBF6F3A808B/)
 
 
-Congrats you've created a mod!
+Congrats, you've created a mod!
 It should look like so:
 
-[previewimg=15355680;sizeOriginal,floatLeft;modlist.png][/previewimg]
+![](https://steamuserimages-a.akamaihd.net/ugc/832512818118578962/FA0B40F00A9368BDF8B688B81F62A6C986E6EACF/)
 
 
 To add a description, tick the "show description" box and enter it into the big box.
 
-[previewimg=15372190;sizeOriginal,floatLeft;desc.png][/previewimg]
+![](https://steamuserimages-a.akamaihd.net/ugc/832512818127284765/3460A1E6F4FA2E486DF58808A0B65097DAF548F4/)
 
 
 To change the icon of your mod, click on the highlighted icon and simply upload the picture you want as your mods icon.
 
-[previewimg=15372191;sizeOriginal,floatLeft;icon.png][/previewimg]
+![](https://steamuserimages-a.akamaihd.net/ugc/832512818127284781/6C21E814131BD75F196B0C800E8CE1EB6698584D/)
 
 
-Save your mod
+Save your mod:
 
-[previewimg=15372192;sizeOriginal,floatLeft;save.png][/previewimg]
+![](https://steamuserimages-a.akamaihd.net/ugc/832512818127284804/E86D08E5BAFD02CEB55A9ED11FA335F52BAD49BA/)
 
 
-And once your mod is complete you can upload it like so:
+And once your mod is complete, you can upload it like so:
 
-[previewimg=15355666;sizeOriginal,floatLeft;upload.png][/previewimg]
+![](https://steamuserimages-a.akamaihd.net/ugc/832512818118565936/3D17C95D73630C0970316052B342FEA6C4D29A57/)
 
-Once it has been approved it can be downloaded by anyone through the in-game mod browser.
+Once it has been approved, it can be downloaded by anyone through the in-game mod browser.
