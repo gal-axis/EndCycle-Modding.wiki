@@ -5,7 +5,6 @@
   - [[Attacks|Toolbox: Creating new Attacks]]
   - [[Backgrounds|Toolbox: Creating A Background]]
   - [[Custom Music / Sounds|Toolbox: Adding your own music and sounds]]
-  - [[Attacks|Toolbox: Creating new Attacks]]
   - [[Characters|Toolbox: Creating A Character]]
   - [[Enemies|Toolbox: Creating An Enemy]]
   - [[Battles|Toolbox: Creating A Battle Scenario]]
