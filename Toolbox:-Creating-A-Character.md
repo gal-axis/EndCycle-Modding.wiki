@@ -27,11 +27,11 @@ Please don't forget to save your patchwork!
 
 Go to the Battle Entity tab and press Add Entity
 
-![](https://steamuserimages-a.akamaihd.net/ugc/832512818127152561/B7DA4F85660246E505D2E2165F0F43931EB9F935/)
+![](https://raw.githubusercontent.com/gal-axis/EndCycle-Modding/master/Wiki%20Images/Toolbox%20-%20Creating%20A%20Character/06-BattleEntityAddEntity.png)
 
 Give your new character a name and description
 
-![](https://steamuserimages-a.akamaihd.net/ugc/832512818127152603/E86A7B2B04E33A43AED21E66F04D7A61E056149C/)
+![](https://raw.githubusercontent.com/gal-axis/EndCycle-Modding/master/Wiki%20Images/Toolbox%20-%20Creating%20A%20Character/07-NameAndDescription.png)
 
 Select the patchwork we just created for the character
 
