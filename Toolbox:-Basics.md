@@ -8,7 +8,7 @@ Let us begin!
 
 To start, think of a good name for your mod, enter it into the highlighted box, and press "Create Mod".
 
-[previewimg=15355665;sizeOriginal,floatLeft;unknown.png][/previewimg]
+[previewimg=15355665;sizeOriginal,floatLeft;https://steamuserimages-a.akamaihd.net/ugc/832512818118565922/13F8D84FECD613BBE872E497F460BCBF6F3A808B/][/previewimg]
 
 
 Congrats you've created a mod!
