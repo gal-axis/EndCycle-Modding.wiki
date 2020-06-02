@@ -3,7 +3,7 @@ Let us show you how you can do just that!
 
 First create a new voc:
 
-![](https://steamuserimages-a.akamaihd.net/ugc/832512818127440833/3D5C1E88FE55C3324A67EBFA778F4F0FB75D0CC5/)
+![](https://raw.githubusercontent.com/gal-axis/EndCycle-Modding/master/Wiki%20Images/Toolbox%20-%20Creating%20new%20Attacks/01-CreateANewVOC.png)
 
 Give it a name and a description
 
