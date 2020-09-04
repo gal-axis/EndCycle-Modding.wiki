@@ -6,7 +6,7 @@ Let's look at a simple example:
 IMAGE HERE
 This Revo script is an attached GameEventListener. The GameEventListener class is extremely powerful: It allows us to listen to every single game event the game issues and hook into any of them we want. In the previous example, we simply listen to whenever a screen is shown and add a white rectangle to the bottom left of the screen!
 
-If we remove the [b]attach[/b] keyword at the beginning of the script and save it, viola! The rectangle will not appear anymore after we enter a new screen.
+If we remove the `attach` keyword at the beginning of the script and save it, viola! The rectangle will not appear anymore after we enter a new screen.
 
 
 But enough with the Hello World-like samples. Let's do something exciting: Our very own attack pattern!
