@@ -26,7 +26,10 @@ A special type of GameScreen, which is used for pretty much any non-battle scree
 
 # MenuMessage
 
-A special type of GameScreenMessage which holds a MenuElement and a MenuElementController. Usually, messages with user input will use this class, and it is used for functionality such as the character selection and battle pause message.
+A special type of GameScreenMessage which holds a MenuElement and a MenuElementController. Usually, messages with user input will use this class, and it is used for functionality such as the character selection and battle pause message. Every menu message has the following properties:
+* MenuElementController: The controller that accepts input from the player and forwards it to the MenuElement
+* MenuElement: The element that will be controlled by the MenuElementController, drawn and updated
+* MenuDefaultElement: The element that will be selected by default when the MenuMessage pops up
 
 # MenuTable
 
