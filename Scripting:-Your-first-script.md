@@ -3,7 +3,7 @@ To kick things off, let's do something exciting: Create and attach a script to t
 But what exactly is "attaching", you might ask? Well, if we want to change how things work or add new functionality to EndCycle, we need a way of communicating with the game. This is where script attaching comes in.
 When a Revo script extends a certain interface or inherits a specific class, it can be specified as "attached" so the script can become part of the game.
 Let's look at a simple example:
-[previewimg=18883702;sizeFull,floatLeft;Attaching.PNG][/previewimg]
+IMAGE HERE
 This Revo script is an attached GameEventListener. The GameEventListener class is extremely powerful: It allows us to listen to every single game event the game issues and hook into any of them we want. In the previous example, we simply listen to whenever a screen is shown and add a white rectangle to the bottom left of the screen!
 
 If we remove the [b]attach[/b] keyword at the beginning of the script and save it, viola! The rectangle will not appear anymore after we enter a new screen.
